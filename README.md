@@ -11,7 +11,6 @@ Développeur Full-Stack & Designer passionné, basé à Bouaké, Côte d'Ivoire.
 - Diplômé(e) d'un **BTS Informatique Développeur d'Applications** en 2025.
 - Spécialisé(e) dans la création d'applications web modernes, rapides et scalables avec des technologies de pointe comme **Next.js**, **PHP** et **MySQL**.
 - Passionné(e) par le **Design UI/UX**, je crée des interfaces élégantes et intuitives pour une expérience utilisateur exceptionnelle.
-- Également **Producteur Musical**, je compose des morceaux originaux, des beats et des arrangements pour divers projets.
 - Toujours à la recherche de nouvelles opportunités pour innover et relever des défis techniques.
 
 ## Compétences & Technologies
