@@ -14,8 +14,6 @@ Développeur Full-Stack & Designer passionné, basé à Bouaké, Côte d'Ivoire.
 
 - Passionné(e) par le **Design UI/UX**, je crée des interfaces élégantes et intuitives pour une expérience utilisateur exceptionnelle.
 
-- Également **Produc**
-
 - Toujours à la recherche de nouvelles opportunités pour innover et relever des défis techniques.
 
 ## Compétences & Technologies
